@@ -1,0 +1,13 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @for (course of courseList; track course) {
+    <ion-button [routerLink]="['/course', course.code]">{{course.code}} - {{course.desc}}</ion-button>
+  }
+</ion-content>
